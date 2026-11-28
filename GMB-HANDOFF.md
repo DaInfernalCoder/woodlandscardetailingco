@@ -12,7 +12,7 @@ Create and launch Finish Ridge Mobile Car Detailing Houston as site 42 of the 10
 - Public phone: `+1 346-594-5805`
 - Street address: `27220 Glen Loch Dr, The Woodlands, TX 77381`
 - Registration defaults: 1 year, high privacy with consent, auto-renew off
-- Booking: https://cal.com/sumitdatta/auto-detail-service
+- Booking: https://woodlandscardetailingco.shop/scheduling
 - Build method: cloned from a validated site family through `scripts/scaffold_sites_from_csv.py`
 - Approval boundary: exact-domain approval is the only launch gate and authorizes the standard automated GitHub, Vercel, custom-host, and DNS workflow
 
