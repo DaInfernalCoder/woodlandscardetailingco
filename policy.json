@@ -1,14 +1,20 @@
 {
   "config": {
-    "cleanUrls": true,
-    "trailingSlash": false,
     "headers": [
       {
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
           },
           {
             "key": "Referrer-Policy",
@@ -17,6 +23,19 @@
           {
             "key": "Permissions-Policy",
             "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      },
+      {
+        "source": "/assets/(.*)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
           }
         ]
       }
@@ -54,31 +73,48 @@
   ],
   "files": [
     "/about/index.html",
-    "/assets/detail-buffing.jpg",
-    "/assets/detail-glass.jpg",
-    "/assets/detail-polish.jpg",
-    "/assets/detail-pressure.jpg",
-    "/assets/detail-wet-paint.jpg",
     "/assets/favicon.svg",
-    "/assets/hero-route.jpg",
+    "/assets/img/clear-headlight-night-coupe-woodlands-tx.webp",
+    "/assets/img/dashboard-steering-interior-detail-woodlands-tx.webp",
+    "/assets/img/detailer-polishing-red-fender-woodlands-tx.webp",
+    "/assets/img/hand-scrubbing-alloy-wheel-woodlands-tx.webp",
+    "/assets/img/pressure-rinse-black-car-woodlands-tx.webp",
+    "/assets/img/suv-soap-wash-the-woodlands-tx.webp",
     "/assets/logo.svg",
-    "/assets/service-foam.jpg",
-    "/assets/service-interior.jpg",
-    "/assets/service-wheel.jpg",
+    "/b628cada158bd2cee5cb0a693cb60f76.txt",
+    "/blog/beating-texas-heat-inside-your-car-the-woodlands/index.html",
+    "/blog/how-often-to-detail-a-daily-driver-the-woodlands/index.html",
+    "/blog/index.html",
+    "/blog/mobile-detailing-vs-automatic-car-wash-the-woodlands/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
-    "/portfolio-components.css",
-    "/portfolio-components.js",
+    "/locations/cochrans-crossing-tx/exterior-car-detailing-cochrans-crossing/index.html",
+    "/locations/cochrans-crossing-tx/headlight-restoration-cochrans-crossing/index.html",
+    "/locations/cochrans-crossing-tx/index.html",
+    "/locations/cochrans-crossing-tx/interior-car-detailing-cochrans-crossing/index.html",
+    "/locations/cochrans-crossing-tx/mobile-car-wash-cochrans-crossing/index.html",
+    "/locations/index.html",
+    "/locations/shenandoah-tx/exterior-car-detailing-shenandoah/index.html",
+    "/locations/shenandoah-tx/headlight-restoration-shenandoah/index.html",
+    "/locations/shenandoah-tx/index.html",
+    "/locations/shenandoah-tx/interior-car-detailing-shenandoah/index.html",
+    "/locations/shenandoah-tx/mobile-car-wash-shenandoah/index.html",
+    "/locations/sterling-ridge-tx/exterior-car-detailing-sterling-ridge/index.html",
+    "/locations/sterling-ridge-tx/headlight-restoration-sterling-ridge/index.html",
+    "/locations/sterling-ridge-tx/index.html",
+    "/locations/sterling-ridge-tx/interior-car-detailing-sterling-ridge/index.html",
+    "/locations/sterling-ridge-tx/mobile-car-wash-sterling-ridge/index.html",
+    "/reviews/index.html",
     "/robots.txt",
-    "/script.js",
-    "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
     "/services/headlight-restoration/index.html",
     "/services/index.html",
     "/services/interior-car-detailing/index.html",
     "/services/mobile-car-wash/index.html",
-    "/sitemap.xml",
-    "/styles.css"
+    "/site.css",
+    "/sitemap.xml"
   ]
 }

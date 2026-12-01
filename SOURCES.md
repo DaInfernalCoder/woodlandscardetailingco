@@ -1,15 +1,9 @@
-# Launch asset sources
+# Website image sources: Woodlands Mobile Car Detailing Co
+Photos are Pexels stock photos (https://www.pexels.com/license/). Illustrative only; not this business's customers or vehicles.
 
-All photographs are licensed Pexels stock used under the [Pexels license](https://www.pexels.com/license/). They illustrate detailing context and do not depict Finish Ridge staff, customers, customer vehicles, or completed Finish Ridge work.
-
-- `hero-route.jpg`: https://www.pexels.com/photo/car-covered-in-foam-in-a-car-wash-5693659/
-- `service-foam.jpg`: https://www.pexels.com/photo/person-washing-car-with-soap-and-sponge-29922283/
-- `service-interior.jpg`: https://www.pexels.com/photo/a-clean-car-interior-5288707/
-- `service-wheel.jpg`: https://www.pexels.com/photo/man-detailing-car-wheel-with-cleaning-products-35244783/
-- `detail-polish.jpg`: https://www.pexels.com/photo/auto-detailing-professional-polishing-car-37809558/
-- `detail-buffing.jpg`: https://www.pexels.com/photo/a-person-buffing-a-car-6870296/
-- `detail-wet-paint.jpg`: https://www.pexels.com/photo/close-up-of-wet-black-car-8012521/
-- `detail-pressure.jpg`: https://www.pexels.com/photo/car-washing-with-soap-and-pressure-washer-4876676/
-- `detail-glass.jpg`: https://www.pexels.com/photo/cleaning-of-car-window-4870706/
-
-The Finish Ridge condition-profile logo is an original SVG created for this site. Barlow Condensed and Manrope are used under their Google Fonts open licenses: https://fonts.google.com/
+- assets/img/suv-soap-wash-the-woodlands-tx.webp: https://www.pexels.com/photo/29504457/
+- assets/img/dashboard-steering-interior-detail-woodlands-tx.webp: https://www.pexels.com/photo/27692895/
+- assets/img/hand-scrubbing-alloy-wheel-woodlands-tx.webp: https://www.pexels.com/photo/4870664/
+- assets/img/detailer-polishing-red-fender-woodlands-tx.webp: https://www.pexels.com/photo/37809560/
+- assets/img/clear-headlight-night-coupe-woodlands-tx.webp: https://www.pexels.com/photo/32723285/
+- assets/img/pressure-rinse-black-car-woodlands-tx.webp: https://www.pexels.com/photo/6873078/

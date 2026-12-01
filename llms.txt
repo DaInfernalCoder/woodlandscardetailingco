@@ -1,27 +1,48 @@
 # Woodlands Mobile Car Detailing Co
+> Appointment-based mobile car detailing in The Woodlands, Texas: interior details, exterior hand washes and headlight polishing, brought to your address.
 
-> Appointment-based mobile car detailing in The Woodlands, Texas.
-
-## Primary pages
-- [Homepage](https://woodlandscardetailingco.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://woodlandscardetailingco.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://woodlandscardetailingco.shop/#local-detailing): How mobile detailing works in The Woodlands.
-
-## Verified business facts
+## Business facts
 - Business name: Woodlands Mobile Car Detailing Co
-- Primary service area: The Woodlands, Texas
+- Address: 27220 Glen Loch Dr, The Woodlands, TX 77381
 - Telephone: +1 346-594-5805
-- Service: Appointment-based mobile car detailing
+- Service area: Cochran's Crossing, Sterling Ridge, Shenandoah and the rest of The Woodlands area, Texas
+- Rates (Dec 2026): Basic Detail $200 (interior), Premium Detail $250 (interior, steam and extraction), Exterior Wash add-on $50
 - Booking: https://woodlandscardetailingco.shop/scheduling
-- Google review profile: https://g.page/r/CeBVpfRbgCI0EBM/review
+- Google reviews: https://g.page/r/CeBVpfRbgCI0EBM/review
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
+## Core pages
+- [Home](https://woodlandscardetailingco.shop/)
 - [Services](https://woodlandscardetailingco.shop/services/)
 - [Interior Car Detailing](https://woodlandscardetailingco.shop/services/interior-car-detailing/)
 - [Exterior Car Detailing](https://woodlandscardetailingco.shop/services/exterior-car-detailing/)
 - [Mobile Car Wash](https://woodlandscardetailingco.shop/services/mobile-car-wash/)
 - [Headlight Restoration & Polishing](https://woodlandscardetailingco.shop/services/headlight-restoration/)
-- [About](https://woodlandscardetailingco.shop/about/)
-- [Contact](https://woodlandscardetailingco.shop/contact/)
-<!-- SEO-NEXT:END -->
+- [Locations](https://woodlandscardetailingco.shop/locations/)
+- [FAQ](https://woodlandscardetailingco.shop/faq/)
+- [Reviews](https://woodlandscardetailingco.shop/reviews/)
+- [Gallery](https://woodlandscardetailingco.shop/gallery/)
+- [About](https://woodlandscardetailingco.shop/about/) and [Contact](https://woodlandscardetailingco.shop/contact/)
+
+## Areas
+- [Cochran's Crossing](https://woodlandscardetailingco.shop/locations/cochrans-crossing-tx/)
+- [Sterling Ridge](https://woodlandscardetailingco.shop/locations/sterling-ridge-tx/)
+- [Shenandoah](https://woodlandscardetailingco.shop/locations/shenandoah-tx/)
+
+## Services by area
+- [Interior Car Detailing in Cochran's Crossing](https://woodlandscardetailingco.shop/locations/cochrans-crossing-tx/interior-car-detailing-cochrans-crossing/)
+- [Exterior Car Detailing in Cochran's Crossing](https://woodlandscardetailingco.shop/locations/cochrans-crossing-tx/exterior-car-detailing-cochrans-crossing/)
+- [Mobile Car Wash in Cochran's Crossing](https://woodlandscardetailingco.shop/locations/cochrans-crossing-tx/mobile-car-wash-cochrans-crossing/)
+- [Headlight Restoration & Polishing in Cochran's Crossing](https://woodlandscardetailingco.shop/locations/cochrans-crossing-tx/headlight-restoration-cochrans-crossing/)
+- [Interior Car Detailing in Sterling Ridge](https://woodlandscardetailingco.shop/locations/sterling-ridge-tx/interior-car-detailing-sterling-ridge/)
+- [Exterior Car Detailing in Sterling Ridge](https://woodlandscardetailingco.shop/locations/sterling-ridge-tx/exterior-car-detailing-sterling-ridge/)
+- [Mobile Car Wash in Sterling Ridge](https://woodlandscardetailingco.shop/locations/sterling-ridge-tx/mobile-car-wash-sterling-ridge/)
+- [Headlight Restoration & Polishing in Sterling Ridge](https://woodlandscardetailingco.shop/locations/sterling-ridge-tx/headlight-restoration-sterling-ridge/)
+- [Interior Car Detailing in Shenandoah](https://woodlandscardetailingco.shop/locations/shenandoah-tx/interior-car-detailing-shenandoah/)
+- [Exterior Car Detailing in Shenandoah](https://woodlandscardetailingco.shop/locations/shenandoah-tx/exterior-car-detailing-shenandoah/)
+- [Mobile Car Wash in Shenandoah](https://woodlandscardetailingco.shop/locations/shenandoah-tx/mobile-car-wash-shenandoah/)
+- [Headlight Restoration & Polishing in Shenandoah](https://woodlandscardetailingco.shop/locations/shenandoah-tx/headlight-restoration-shenandoah/)
+
+## Guides
+- [Mobile detailing vs. an automatic car wash](https://woodlandscardetailingco.shop/blog/mobile-detailing-vs-automatic-car-wash-the-woodlands/): Mobile detailing versus an automatic car wash in The Woodlands, TX: what each does to your paint, your time and your budget.
+- [Beating Texas heat inside your car's interior](https://woodlandscardetailingco.shop/blog/beating-texas-heat-inside-your-car-the-woodlands/): How Texas heat and humidity damage car interiors in The Woodlands, TX, and the habits that protect dashboards, leather and carpet.
+- [How often should a daily driver be detailed?](https://woodlandscardetailingco.shop/blog/how-often-to-detail-a-daily-driver-the-woodlands/): How often to detail a daily driver in The Woodlands, TX: a simple schedule for interior details, washes and headlight care.
